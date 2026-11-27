@@ -1,3 +1,8 @@
+/*
+  @UPDATEURL: https://github.com/AvaLilac/ProfileConnections/raw/refs/heads/main/ProfileConnections.js
+  @VERSION: 1.0
+*/
+
 (function() {
     if (window.__PROFILE_CONNECTIONS__) return;
     window.__PROFILE_CONNECTIONS__ = true;
