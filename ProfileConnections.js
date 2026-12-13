@@ -1,6 +1,6 @@
 /*
   @UPDATEURL: https://raw.githubusercontent.com/AvaLilac/ProfileConnections/refs/heads/main/ProfileConnections.js
-  @VERSION: 1.2
+  @VERSION: 1.1
 */
 
 (function() {
